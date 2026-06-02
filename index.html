@@ -1,0 +1,1442 @@
+﻿<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Destrave seu Emagrecimento Agora | Eliene Carvalho</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@300;400;500&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+ <style>
+    :root {
+    --verde: #1a3a2a;
+    --verde-medio: #2d5c3e;
+    --verde-claro: #4a8c5c;
+    --verde-suave: #e8f0eb;
+    --rosa: #e8758a;
+    --rosa-claro: #f2a5b3;
+    --rosa-palido: #fdf0f2;
+    --ouro: #c9a96e;
+    --branco: #fdfaf7;
+    --texto: #1a1a1a;
+  }
+
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+
+  html { scroll-behavior: smooth; }
+
+
+  body {
+    font-family: 'DM Sans', sans-serif;
+    background: var(--branco);
+    color: var(--texto);
+    overflow-x: hidden;
+  }
+
+
+  /* ===================== TELA 1: HERO ===================== */
+  #tela-hero {
+    min-height: 100vh;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+  }
+
+
+  .hero-bg {
+    position: absolute;
+    inset: 0;
+    background: 
+      linear-gradient(160deg, rgba(26,58,42,0.88) 0%, rgba(26,58,42,0.70) 40%, rgba(232,117,138,0.45) 100%);
+    z-index: 1;
+  }
+
+
+  /* Placeholder para foto — troque o background-image quando tiver a foto */
+  .hero-foto {
+    position: absolute;
+    inset: 0;
+    background-image: url('SUA_FOTO_AQUI.jpg');
+    background-size: cover;
+    background-position: center top;
+    background-color: #2d5c3e;
+    z-index: 0;
+  }
+
+
+  /* Textura sutil */
+  .hero-bg::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background-image: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23ffffff' fill-opacity='0.03'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+  }
+
+
+  .hero-content {
+    position: relative;
+    z-index: 2;
+    text-align: center;
+    padding: 40px 24px;
+    max-width: 700px;
+  }
+
+
+  .hero-badge {
+    display: inline-block;
+    background: rgba(232,117,138,0.25);
+    border: 1px solid rgba(232,117,138,0.5);
+    color: var(--rosa-claro);
+    font-size: 12px;
+    font-weight: 500;
+    letter-spacing: 2.5px;
+    text-transform: uppercase;
+    padding: 8px 20px;
+    border-radius: 40px;
+    margin-bottom: 28px;
+    backdrop-filter: blur(8px);
+  }
+
+
+  .hero-titulo {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(2.4rem, 6vw, 4rem);
+    font-weight: 700;
+    color: #fff;
+    line-height: 1.15;
+    margin-bottom: 20px;
+    letter-spacing: -0.5px;
+  }
+
+
+  .hero-titulo span {
+    color: var(--rosa-claro);
+    font-style: italic;
+  }
+
+
+  .hero-subtitulo {
+    font-size: clamp(1rem, 2.5vw, 1.2rem);
+    color: rgba(255,255,255,0.85);
+    line-height: 1.7;
+    margin-bottom: 44px;
+    font-weight: 300;
+    max-width: 520px;
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+
+  .hero-btn {
+    display: inline-block;
+    background: linear-gradient(135deg, var(--rosa) 0%, #d45f76 100%);
+    color: #fff;
+    font-family: 'DM Sans', sans-serif;
+    font-size: 1.05rem;
+    font-weight: 500;
+    padding: 18px 48px;
+    border-radius: 60px;
+    border: none;
+    cursor: pointer;
+    letter-spacing: 0.3px;
+    box-shadow: 0 8px 30px rgba(232,117,138,0.4), 0 2px 8px rgba(0,0,0,0.2);
+    transition: all 0.3s ease;
+    text-decoration: none;
+    position: relative;
+    overflow: hidden;
+  }
+
+
+  .hero-btn::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(135deg, rgba(255,255,255,0.15), transparent);
+    border-radius: inherit;
+  }
+
+
+  .hero-btn:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 14px 40px rgba(232,117,138,0.5), 0 4px 12px rgba(0,0,0,0.2);
+  }
+
+
+  .hero-assinatura {
+    position: absolute;
+    bottom: 32px;
+    left: 50%;
+    transform: translateX(-50%);
+    z-index: 2;
+    text-align: center;
+  }
+
+
+  .hero-assinatura p {
+    color: rgba(255,255,255,0.65);
+    font-size: 13px;
+    font-weight: 300;
+    letter-spacing: 0.5px;
+  }
+
+
+  .hero-assinatura strong {
+    color: rgba(255,255,255,0.9);
+    font-weight: 500;
+  }
+
+
+  .hero-scroll {
+    position: absolute;
+    bottom: 80px;
+    left: 50%;
+    transform: translateX(-50%);
+    z-index: 2;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 6px;
+    opacity: 0.5;
+    animation: pulse 2s infinite;
+  }
+
+
+  .scroll-dot {
+    width: 6px; height: 6px;
+    background: #fff;
+    border-radius: 50%;
+  }
+
+
+  @keyframes pulse {
+    0%, 100% { opacity: 0.4; transform: translateX(-50%) translateY(0); }
+    50% { opacity: 0.8; transform: translateX(-50%) translateY(6px); }
+  }
+
+
+  /* ===================== TELA 2: ANÁLISE ===================== */
+  #tela-analise {
+    display: none;
+    min-height: 100vh;
+    background: var(--branco);
+  }
+
+
+  .analise-header {
+    background: linear-gradient(135deg, var(--verde) 0%, var(--verde-medio) 100%);
+    padding: 32px 24px;
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+  }
+
+
+  .analise-header::before {
+    content: '';
+    position: absolute;
+    top: -40px; right: -40px;
+    width: 180px; height: 180px;
+    background: rgba(232,117,138,0.15);
+    border-radius: 50%;
+  }
+
+
+  .analise-header::after {
+    content: '';
+    position: absolute;
+    bottom: -60px; left: -30px;
+    width: 200px; height: 200px;
+    background: rgba(255,255,255,0.05);
+    border-radius: 50%;
+  }
+
+
+  .analise-header h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(1.5rem, 4vw, 2rem);
+    color: #fff;
+    font-weight: 600;
+    position: relative;
+    z-index: 1;
+  }
+
+
+  .analise-header p {
+    color: rgba(255,255,255,0.75);
+    font-size: 14px;
+    margin-top: 8px;
+    font-weight: 300;
+    position: relative;
+    z-index: 1;
+  }
+
+
+  /* Barra de progresso */
+  .progress-wrap {
+    background: #f0f4f1;
+    padding: 20px 24px 0;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    box-shadow: 0 2px 12px rgba(0,0,0,0.06);
+  }
+
+
+  .progress-info {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 10px;
+  }
+
+
+  .progress-label {
+    font-size: 12px;
+    color: var(--verde-medio);
+    font-weight: 500;
+    letter-spacing: 0.5px;
+    text-transform: uppercase;
+  }
+
+
+  .progress-num {
+    font-size: 13px;
+    color: var(--verde-claro);
+    font-weight: 500;
+  }
+
+
+  .progress-bar-bg {
+    width: 100%;
+    height: 5px;
+    background: #dde8e0;
+    border-radius: 10px;
+    overflow: hidden;
+    margin-bottom: 0;
+  }
+
+
+  .progress-bar-fill {
+    height: 100%;
+    background: linear-gradient(90deg, var(--verde-claro), var(--rosa));
+    border-radius: 10px;
+    transition: width 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+    width: 0%;
+  }
+
+
+  /* Dados iniciais */
+  .dados-form {
+    padding: 32px 24px;
+    max-width: 560px;
+    margin: 0 auto;
+  }
+
+
+  .dados-form h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.4rem;
+    color: var(--verde);
+    margin-bottom: 8px;
+  }
+
+
+  .dados-form p {
+    font-size: 14px;
+    color: #666;
+    margin-bottom: 28px;
+    line-height: 1.6;
+  }
+
+
+  .campo-grupo {
+    margin-bottom: 20px;
+  }
+
+
+  .campo-grupo label {
+    display: block;
+    font-size: 13px;
+    font-weight: 500;
+    color: var(--verde);
+    margin-bottom: 8px;
+    letter-spacing: 0.3px;
+  }
+
+
+  .campo-grupo input {
+    width: 100%;
+    padding: 15px 18px;
+    border: 1.5px solid #dde8e0;
+    border-radius: 12px;
+    font-family: 'DM Sans', sans-serif;
+    font-size: 15px;
+    color: var(--texto);
+    background: #fff;
+    transition: all 0.2s;
+    outline: none;
+  }
+
+
+  .campo-grupo input:focus {
+    border-color: var(--verde-claro);
+    box-shadow: 0 0 0 3px rgba(74,140,92,0.12);
+  }
+
+
+  .campo-grupo input::placeholder {
+    color: #b0bfb5;
+  }
+
+
+  .pergunta-nome {
+    color: var(--rosa);
+    font-style: italic;
+  }
+
+
+  /* Bloco de perguntas */
+  .perguntas-wrap {
+    display: none;
+    padding: 0 24px 40px;
+    max-width: 560px;
+    margin: 0 auto;
+  }
+
+
+  .pergunta-bloco {
+    display: none;
+    animation: fadeUp 0.4s ease;
+  }
+
+
+  .pergunta-bloco.ativa {
+    display: block;
+  }
+
+
+  @keyframes fadeUp {
+    from { opacity: 0; transform: translateY(16px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+
+
+  .pergunta-categoria {
+    display: inline-block;
+    font-size: 11px;
+    font-weight: 500;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: var(--rosa);
+    margin: 28px 0 12px;
+  }
+
+
+  .pergunta-texto {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(1.15rem, 3vw, 1.4rem);
+    color: var(--verde);
+    line-height: 1.45;
+    margin-bottom: 24px;
+    font-weight: 600;
+  }
+
+
+  .opcoes-lista {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+  }
+
+
+  .opcao-btn {
+    width: 100%;
+    padding: 16px 20px;
+    background: #fff;
+    border: 1.5px solid #dde8e0;
+    border-radius: 14px;
+    font-family: 'DM Sans', sans-serif;
+    font-size: 14.5px;
+    color: #444;
+    text-align: left;
+    cursor: pointer;
+    transition: all 0.22s ease;
+    line-height: 1.5;
+    position: relative;
+    overflow: hidden;
+  }
+
+
+  .opcao-btn::before {
+    content: '';
+    position: absolute;
+    left: 0; top: 0; bottom: 0;
+    width: 4px;
+    background: transparent;
+    transition: background 0.2s;
+    border-radius: 4px 0 0 4px;
+  }
+
+
+  .opcao-btn:hover {
+    border-color: var(--verde-claro);
+    background: var(--verde-suave);
+    color: var(--verde);
+    transform: translateX(3px);
+  }
+
+
+  .opcao-btn:hover::before {
+    background: var(--verde-claro);
+  }
+
+
+  .opcao-btn.selecionada {
+    border-color: var(--verde-medio);
+    background: linear-gradient(135deg, #e8f5ec 0%, #f0f8f2 100%);
+    color: var(--verde);
+    font-weight: 500;
+    transform: translateX(3px);
+  }
+
+
+  .opcao-btn.selecionada::before {
+    background: var(--verde-medio);
+  }
+
+
+  /* Navegação */
+  .nav-btns {
+    display: flex;
+    gap: 12px;
+    margin-top: 32px;
+    padding: 0 24px;
+    max-width: 560px;
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+
+  .btn-voltar {
+    flex: 1;
+    padding: 15px;
+    background: transparent;
+    border: 1.5px solid #dde8e0;
+    border-radius: 50px;
+    font-family: 'DM Sans', sans-serif;
+    font-size: 14px;
+    color: #888;
+    cursor: pointer;
+    transition: all 0.2s;
+  }
+
+
+  .btn-voltar:hover {
+    border-color: var(--verde-claro);
+    color: var(--verde);
+  }
+
+
+  .btn-avancar {
+    flex: 2;
+    padding: 15px;
+    background: linear-gradient(135deg, var(--verde-medio), var(--verde));
+    border: none;
+    border-radius: 50px;
+    font-family: 'DM Sans', sans-serif;
+    font-size: 15px;
+    font-weight: 500;
+    color: #fff;
+    cursor: pointer;
+    transition: all 0.25s;
+    box-shadow: 0 6px 20px rgba(26,58,42,0.25);
+  }
+
+
+  .btn-avancar:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 10px 28px rgba(26,58,42,0.3);
+  }
+
+
+  .btn-avancar:disabled {
+    opacity: 0.45;
+    cursor: not-allowed;
+    transform: none;
+  }
+
+
+  /* ===================== TELA 3: DIAGNÓSTICO ===================== */
+  #tela-diagnostico {
+    display: none;
+    min-height: 100vh;
+    background: var(--branco);
+  }
+
+
+  .diag-header {
+    background: linear-gradient(135deg, var(--verde) 0%, var(--verde-medio) 100%);
+    padding: 40px 24px 60px;
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+  }
+
+
+  .diag-header::before {
+    content: '';
+    position: absolute;
+    top: -60px; right: -60px;
+    width: 240px; height: 240px;
+    background: rgba(232,117,138,0.12);
+    border-radius: 50%;
+  }
+
+
+  .diag-icone {
+    width: 72px; height: 72px;
+    background: rgba(255,255,255,0.12);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 20px;
+    font-size: 32px;
+    border: 1px solid rgba(255,255,255,0.2);
+    backdrop-filter: blur(8px);
+    position: relative;
+    z-index: 1;
+  }
+
+
+  .diag-header h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(1.3rem, 4vw, 1.7rem);
+    color: #fff;
+    font-weight: 600;
+    margin-bottom: 6px;
+    position: relative;
+    z-index: 1;
+  }
+
+
+  .diag-header p {
+    color: rgba(255,255,255,0.7);
+    font-size: 13px;
+    position: relative;
+    z-index: 1;
+  }
+
+
+  .diag-perfil-card {
+    background: #fff;
+    border-radius: 20px 20px 0 0;
+    margin-top: -24px;
+    position: relative;
+    z-index: 2;
+    padding: 32px 24px;
+    max-width: 560px;
+    margin-left: auto;
+    margin-right: auto;
+    box-shadow: 0 -4px 20px rgba(0,0,0,0.06);
+  }
+
+
+  .perfil-tag {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    background: linear-gradient(135deg, var(--rosa-palido), #fff0f3);
+    border: 1px solid rgba(232,117,138,0.3);
+    border-radius: 40px;
+    padding: 8px 18px;
+    font-size: 12px;
+    font-weight: 500;
+    color: var(--rosa);
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    margin-bottom: 16px;
+  }
+
+
+  .perfil-nome {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(1.4rem, 4vw, 1.9rem);
+    color: var(--verde);
+    font-weight: 700;
+    margin-bottom: 16px;
+    line-height: 1.2;
+  }
+
+
+  .perfil-desc {
+    font-size: 15px;
+    color: #555;
+    line-height: 1.75;
+    margin-bottom: 24px;
+  }
+
+
+  .perfil-desc strong {
+    color: var(--verde);
+  }
+
+
+  .perfil-sinais {
+    background: linear-gradient(135deg, var(--verde-suave), #f5faf6);
+    border-radius: 14px;
+    padding: 20px;
+    margin-bottom: 24px;
+    border-left: 3px solid var(--verde-claro);
+  }
+
+
+  .perfil-sinais h4 {
+    font-size: 12px;
+    font-weight: 600;
+    color: var(--verde);
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    margin-bottom: 12px;
+  }
+
+
+  .perfil-sinais ul {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+  }
+
+
+  .perfil-sinais ul li {
+    font-size: 14px;
+    color: #555;
+    padding-left: 20px;
+    position: relative;
+    line-height: 1.5;
+  }
+
+
+  .perfil-sinais ul li::before {
+    content: '✓';
+    position: absolute;
+    left: 0;
+    color: var(--verde-claro);
+    font-weight: 700;
+  }
+
+
+  .perfil-mensagem {
+    font-size: 15px;
+    color: #444;
+    line-height: 1.75;
+    font-style: italic;
+    border-left: 2px solid var(--rosa-claro);
+    padding-left: 16px;
+    margin-bottom: 32px;
+  }
+
+
+  /* Seção WhatsApp */
+  .diag-whatsapp {
+    background: linear-gradient(135deg, var(--verde) 0%, var(--verde-medio) 100%);
+    padding: 32px 24px;
+    text-align: center;
+    max-width: 560px;
+    margin: 0 auto;
+    border-radius: 20px;
+    margin-bottom: 40px;
+    box-shadow: 0 8px 32px rgba(26,58,42,0.2);
+    position: relative;
+    overflow: hidden;
+  }
+
+
+  .diag-whatsapp::before {
+    content: '';
+    position: absolute;
+    top: -30px; right: -30px;
+    width: 120px; height: 120px;
+    background: rgba(232,117,138,0.15);
+    border-radius: 50%;
+  }
+
+
+  .diag-whatsapp h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.3rem;
+    color: #fff;
+    margin-bottom: 10px;
+    position: relative;
+    z-index: 1;
+  }
+
+
+  .diag-whatsapp p {
+    font-size: 13.5px;
+    color: rgba(255,255,255,0.75);
+    line-height: 1.6;
+    margin-bottom: 24px;
+    position: relative;
+    z-index: 1;
+  }
+
+
+  .btn-whatsapp {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    background: #25D366;
+    color: #fff;
+    font-family: 'DM Sans', sans-serif;
+    font-size: 15px;
+    font-weight: 600;
+    padding: 16px 36px;
+    border-radius: 50px;
+    text-decoration: none;
+    box-shadow: 0 6px 24px rgba(37,211,102,0.35);
+    transition: all 0.25s;
+    position: relative;
+    z-index: 1;
+  }
+
+
+  .btn-whatsapp:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 12px 32px rgba(37,211,102,0.45);
+  }
+
+
+  .btn-whatsapp svg {
+    width: 20px; height: 20px;
+    fill: #fff;
+  }
+
+
+  .rodape {
+    text-align: center;
+    padding: 24px;
+    font-size: 12px;
+    color: #aaa;
+  }
+
+
+  .rodape strong {
+    color: var(--verde-claro);
+  }
+
+
+  /* Utilitários */
+  .oculto { display: none !important; }
+
+
+  .separador {
+    height: 1px;
+    background: linear-gradient(90deg, transparent, #dde8e0, transparent);
+    margin: 32px 0;
+  }
+
+
+  /* Responsividade */
+  @media (max-width: 480px) {
+    .hero-content { padding: 32px 20px; }
+    .hero-btn { padding: 16px 36px; font-size: 1rem; }
+    .dados-form, .perguntas-wrap { padding-left: 20px; padding-right: 20px; }
+    .nav-btns { padding: 0 20px; }
+    .diag-perfil-card, .diag-whatsapp { margin-left: 16px; margin-right: 16px; }
+  }
+</style>
+</head>
+<body>
+
+
+<!-- ===================== TELA 1: HERO ===================== -->
+<section id="tela-hero">
+  <div class="hero-foto"></div>
+  <div class="hero-bg"></div>
+
+
+  <div class="hero-content">
+    <div class="hero-badge">Análise Comportamental Gratuita</div>
+    <h1 class="hero-titulo">
+      Destrave seu<br><span>emagrecimento</span><br>agora
+    </h1>
+    <p class="hero-subtitulo">
+      Descubra o que está te impedindo de emagrecer de vez e receba um diagnóstico personalizado do seu comportamento alimentar.
+    </p>
+    <button class="hero-btn" onclick="irParaAnalise()">
+      Quero descobrir agora →
+    </button>
+  </div>
+
+
+  <div class="hero-assinatura">
+    <p><strong>Eliene Carvalho</strong> &nbsp;·&nbsp; Especialista do Comportamento Alimentar, Nutricionista</p>
+  </div>
+</section>
+
+
+<!-- ===================== TELA 2: ANÁLISE ===================== -->
+<section id="tela-analise">
+
+
+  <div class="analise-header">
+    <h2>Análise Comportamental</h2>
+    <p>Responda com sinceridade. Quanto mais honesta, mais preciso será o seu diagnóstico.</p>
+  </div>
+
+
+  <div class="progress-wrap" id="progress-wrap">
+    <div class="progress-info">
+      <span class="progress-label">Seu progresso</span>
+      <span class="progress-num" id="progress-num">0 de 9</span>
+    </div>
+    <div class="progress-bar-bg">
+      <div class="progress-bar-fill" id="progress-bar"></div>
+    </div>
+    <div style="height:16px;"></div>
+  </div>
+
+
+  <!-- Dados iniciais -->
+  <div class="dados-form" id="dados-form">
+    <h3>Antes de começar...</h3>
+    <p>Preciso saber um pouco sobre você para personalizar seu diagnóstico.</p>
+
+
+    <div class="campo-grupo">
+      <label>Qual é o seu nome?</label>
+      <input type="text" id="campo-nome" placeholder="Digite seu nome" />
+    </div>
+    <div class="campo-grupo">
+      <label>Qual é a sua idade?</label>
+      <input type="number" id="campo-whats" placeholder="Ex: 34" min="18" max="80" />
+    </div>
+
+
+    <div class="nav-btns" style="padding:0; margin-top:28px;">
+      <button class="btn-avancar" onclick="iniciarPerguntas()" style="flex:1;">
+        Começar análise →
+      </button>
+    </div>
+  </div>
+
+
+  <!-- Perguntas -->
+  <div class="perguntas-wrap" id="perguntas-wrap">
+
+
+    <!-- PERGUNTA 1 -->
+    <div class="pergunta-bloco" id="p1">
+      <span class="pergunta-categoria">🌿 Comportamento alimentar</span>
+      <p class="pergunta-texto"><span class="lead-nome"></span>quando você termina de comer além do que planejava, qual é o sentimento que vem logo em seguida?</p>
+      <div class="opcoes-lista">
+        <button class="opcao-btn" onclick="selecionar(this, 1, 'culpa', 'Culpa imediata — ela se pune depois de cada deslize')" >Uma culpa enorme. Sinto que estraguei tudo.</button>
+        <button class="opcao-btn" onclick="selecionar(this, 1, 'negacao', 'Negação — minimiza os excessos e empurra para depois')" >Tento ignorar. Digo que amanhã compensa.</button>
+        <button class="opcao-btn" onclick="selecionar(this, 1, 'ansiedade', 'Ansiedade — a comida é resposta emocional')" >Fico ansiosa pensando no estrago que fiz.</button>
+        <button class="opcao-btn" onclick="selecionar(this, 1, 'resignacao', 'Resignação — desistência cíclica')" >Bate um desânimo. Parece que não tenho jeito mesmo.</button>
+      </div>
+    </div>
+
+
+    <!-- PERGUNTA 2 -->
+    <div class="pergunta-bloco" id="p2">
+      <span class="pergunta-categoria">🌿 Gatilhos emocionais</span>
+      <p class="pergunta-texto"><span class="lead-nome"></span>em qual situação você percebe que come mais do que o necessário?</p>
+      <div class="opcoes-lista">
+        <button class="opcao-btn" onclick="selecionar(this, 2, 'ansiedade', 'Come por ansiedade e estresse')" >Quando estou estressada ou preocupada com algo.</button>
+        <button class="opcao-btn" onclick="selecionar(this, 2, 'tedio', 'Come por tédio e vazio emocional')" >Quando estou entediada ou sem fazer nada.</button>
+        <button class="opcao-btn" onclick="selecionar(this, 2, 'social', 'Come por pressão social e ambiente')" >Em reuniões com família ou amigos, não consigo me controlar.</button>
+        <button class="opcao-btn" onclick="selecionar(this, 2, 'recompensa', 'Come como recompensa emocional')" >Quando me sinto bem e quero me recompensar.</button>
+      </div>
+    </div>
+
+
+    <!-- PERGUNTA 3 -->
+    <div class="pergunta-bloco" id="p3">
+      <span class="pergunta-categoria">🌿 Relação com dietas</span>
+      <p class="pergunta-texto"><span class="lead-nome"></span>como costuma ser a sua relação com as dietas que você já tentou?</p>
+      <div class="opcoes-lista">
+        <button class="opcao-btn" onclick="selecionar(this, 3, 'perfeccionismo', 'Tudo ou nada — perfeccionismo que leva à desistência')" >Começo com tudo, qualquer deslize e desisto completamente.</button>
+        <button class="opcao-btn" onclick="selecionar(this, 3, 'sanfona', 'Efeito sanfona claro — perde e recupera')" >Emagreço, mas volto a engordar tudo. Parece um ciclo sem fim.</button>
+        <button class="opcao-btn" onclick="selecionar(this, 3, 'restricao', 'Restrição extrema seguida de compulsão')" >Consigo seguir por um tempo, mas a restrição acaba me fazendo comer muito.</button>
+        <button class="opcao-btn" onclick="selecionar(this, 3, 'bloqueio', 'Dificuldade de começar — bloqueio mental')" >Sei o que fazer, mas não consigo colocar em prática.</button>
+      </div>
+    </div>
+
+
+    <!-- PERGUNTA 4 -->
+    <div class="pergunta-bloco" id="p4">
+      <span class="pergunta-categoria">🌿 Constância</span>
+      <p class="pergunta-texto"><span class="lead-nome"></span>qual é o maior obstáculo que te faz parar quando você começa a ir bem?</p>
+      <div class="opcoes-lista">
+        <button class="opcao-btn" onclick="selecionar(this, 4, 'ansiedade', 'Ansiedade sabota o progresso')" >Um momento de ansiedade ou tensão que derruba tudo.</button>
+        <button class="opcao-btn" onclick="selecionar(this, 4, 'perfeccionismo', 'Perfeccionismo que vira desistência')" >Erro uma vez e já me saboto de vez.</button>
+        <button class="opcao-btn" onclick="selecionar(this, 4, 'rotina', 'Rotina caótica sem planejamento')" >A rotina bagunçada não me deixa ter consistência.</button>
+        <button class="opcao-btn" onclick="selecionar(this, 4, 'motivacao', 'Perda de motivação sem resultado imediato')" >Quando o resultado tarda, perco a motivação.</button>
+      </div>
+    </div>
+
+
+    <!-- PERGUNTA 5 -->
+    <div class="pergunta-bloco" id="p5">
+      <span class="pergunta-categoria">🌿 Autoconhecimento</span>
+      <p class="pergunta-texto"><span class="lead-nome"></span>você consegue identificar quando está comendo por fome real ou por emoção?</p>
+      <div class="opcoes-lista">
+        <button class="opcao-btn" onclick="selecionar(this, 5, 'nao', 'Não distingue fome real de fome emocional')" >Não. Só percebo depois que já comi demais.</button>
+        <button class="opcao-btn" onclick="selecionar(this, 5, 'as-vezes', 'Consciência parcial — sabe mas não consegue parar')" >Às vezes percebo na hora, mas não consigo parar.</button>
+        <button class="opcao-btn" onclick="selecionar(this, 5, 'confuso', 'Confusão entre emoção e fome física')" >Fico confusa. A fome aparece muito rápido quando estou mal.</button>
+        <button class="opcao-btn" onclick="selecionar(this, 5, 'sim', 'Boa consciência mas dificuldade de agir')" >Sei distinguir, mas ainda cedo à vontade mesmo assim.</button>
+      </div>
+    </div>
+
+
+    <!-- PERGUNTA 6 -->
+    <div class="pergunta-bloco" id="p6">
+      <span class="pergunta-categoria">🌿 Corpo e autoestima</span>
+      <p class="pergunta-texto"><span class="lead-nome"></span>como você se sente em relação ao seu corpo hoje?</p>
+      <div class="opcoes-lista">
+        <button class="opcao-btn" onclick="selecionar(this, 6, 'vergonha', 'Vergonha e evitamento do próprio corpo')" >Sinto vergonha. Evito espelhos e fotos.</button>
+        <button class="opcao-btn" onclick="selecionar(this, 6, 'frustracao', 'Frustração com o próprio esforço')" >Me sinto frustrada com tanto esforço e pouco resultado.</button>
+        <button class="opcao-btn" onclick="selecionar(this, 6, 'desconexao', 'Desconexão corpo-mente')" >Parece que meu corpo não me obedece, mesmo quando me esforço.</button>
+        <button class="opcao-btn" onclick="selecionar(this, 6, 'cansaco', 'Cansaço emocional com o processo')" >Estou cansada de lutar contra mim mesma.</button>
+      </div>
+    </div>
+
+
+    <!-- PERGUNTA 7 -->
+    <div class="pergunta-bloco" id="p7">
+      <span class="pergunta-categoria">🌿 Saúde intestinal</span>
+      <p class="pergunta-texto"><span class="lead-nome"></span>com que frequência você sente inchaço, má digestão ou desconforto abdominal?</p>
+      <div class="opcoes-lista">
+        <button class="opcao-btn" onclick="selecionar(this, 7, 'sempre', 'Inflamação intestinal constante')" >Quase todo dia. Minha barriga é meu maior incômodo.</button>
+        <button class="opcao-btn" onclick="selecionar(this, 7, 'apos-excessos', 'Reações após excessos alimentares')" >Sempre que como algo fora da dieta, fico inchada por dias.</button>
+        <button class="opcao-btn" onclick="selecionar(this, 7, 'estresse', 'Intestino sensível ao estresse')" >Quando estou ansiosa ou estressada, meu intestino fica louco.</button>
+        <button class="opcao-btn" onclick="selecionar(this, 7, 'raramente', 'Boa saúde intestinal')" >Raramente. Não tenho muito problema com isso.</button>
+      </div>
+    </div>
+
+
+    <!-- PERGUNTA 8 -->
+    <div class="pergunta-bloco" id="p8">
+      <span class="pergunta-categoria">🌿 Mentalidade</span>
+      <p class="pergunta-texto"><span class="lead-nome"></span>quando você pensa em emagrecer, qual pensamento aparece primeiro?</p>
+      <div class="opcoes-lista">
+        <button class="opcao-btn" onclick="selecionar(this, 8, 'restricao-mental', 'Associa emagrecimento à privação')" >Já penso em tudo que vou ter que abrir mão.</button>
+        <button class="opcao-btn" onclick="selecionar(this, 8, 'duvida', 'Dúvida sobre a própria capacidade')" >"Será que dessa vez vai funcionar?" Duvido de mim mesma.</button>
+        <button class="opcao-btn" onclick="selecionar(this, 8, 'urgencia', 'Urgência e pressão de resultado rápido')" >Quero resultado rápido. A demora me frustra muito.</button>
+        <button class="opcao-btn" onclick="selecionar(this, 8, 'cansaco-mental', 'Cansaço mental de recomeçar sempre')" >Sinto aquele peso de saber que vou ter que recomeçar tudo.</button>
+      </div>
+    </div>
+
+
+    <!-- PERGUNTA 9 -->
+    <div class="pergunta-bloco" id="p9">
+      <span class="pergunta-categoria">🌿 Transformação</span>
+      <p class="pergunta-texto"><span class="lead-nome"></span>o que você mais quer sentir quando olhar no espelho daqui a 3 meses?</p>
+      <div class="opcoes-lista">
+        <button class="opcao-btn" onclick="selecionar(this, 9, 'leveza', 'Busca leveza e paz com o próprio corpo')" >Leveza. Paz comigo mesma, sem culpa e sem ansiedade.</button>
+        <button class="opcao-btn" onclick="selecionar(this, 9, 'controle', 'Quer controle e autonomia alimentar')" >Controle. Quero sentir que a comida não me domina mais.</button>
+        <button class="opcao-btn" onclick="selecionar(this, 9, 'confianca', 'Busca confiança e autoestima')" >Confiança. Quero me sentir bonita e segura de novo.</button>
+        <button class="opcao-btn" onclick="selecionar(this, 9, 'saude', 'Prioriza saúde e energia')" >Saúde. Quero mais energia, disposição e leveza no corpo.</button>
+      </div>
+    </div>
+
+
+  </div><!-- fim perguntas-wrap -->
+
+
+  <div class="nav-btns" id="nav-btns" style="display:none; padding-bottom:40px;">
+    <button class="btn-voltar" id="btn-voltar" onclick="voltarPergunta()">← Voltar</button>
+    <button class="btn-avancar" id="btn-avancar" onclick="avancarPergunta()" disabled>Próxima →</button>
+  </div>
+
+
+</section>
+
+
+<!-- ===================== TELA 3: DIAGNÓSTICO ===================== -->
+<section id="tela-diagnostico">
+
+
+  <div class="diag-header">
+    <div class="diag-icone">🌿</div>
+    <h2>Seu diagnóstico está pronto</h2>
+    <p id="diag-saudacao">Olá! Veja o que descobrimos sobre você.</p>
+  </div>
+
+
+  <div class="diag-perfil-card">
+    <div class="perfil-tag">✦ Seu perfil comportamental</div>
+    <h2 class="perfil-nome" id="perfil-nome">...</h2>
+    <p class="perfil-desc" id="perfil-desc">...</p>
+    <div class="perfil-sinais">
+      <h4>Sinais que identificamos em você</h4>
+      <ul id="perfil-sinais-lista"></ul>
+    </div>
+    <p class="perfil-mensagem" id="perfil-mensagem">...</p>
+  </div>
+
+
+  <div class="separador" style="max-width:560px; margin:0 auto;"></div>
+
+
+  <div class="diag-whatsapp">
+    <h3>Receba orientação personalizada</h3>
+    <p>Seu diagnóstico foi gerado. Agora envie para a Eliene e receba um direcionamento exclusivo para destravar o seu emagrecimento.</p>
+    <a id="btn-whatsapp" href="#" class="btn-whatsapp" target="_blank">
+      <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+        <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+      </svg>
+      Enviar meu diagnóstico para Eliene
+    </a>
+  </div>
+
+
+  <div class="rodape">
+    <p>© 2025 <strong>Eliene Carvalho</strong> · Especialista do Comportamento Alimentar, Nutricionista</p>
+  </div>
+
+
+</section>
+
+
+<script>
+// ===================== ESTADO =====================
+const estado = {
+  nome: '',
+  whats: '',
+  etapa: 0, // 0 = dados, 1-9 = perguntas
+  totalPerguntas: 9,
+  respostas: {},
+  perfil: null
+};
+
+
+// ===================== NAVEGAÇÃO =====================
+function irParaAnalise() {
+  document.getElementById('tela-hero').style.display = 'none';
+  document.getElementById('tela-analise').style.display = 'block';
+  atualizarProgresso();
+  window.scrollTo({ top: 0, behavior: 'smooth' });
+}
+
+
+// ===================== DADOS INICIAIS =====================
+function iniciarPerguntas() {
+  const nome = document.getElementById('campo-nome').value.trim();
+  const whats = document.getElementById('campo-whats').value.trim();
+
+
+  if (!nome) { alert('Por favor, informe seu nome.'); return; }
+  if (!whats) { alert('Por favor, informe sua idade.'); return; }
+
+
+  estado.nome = nome;
+  estado.whats = whats;
+  estado.etapa = 1;
+
+
+  document.getElementById('dados-form').style.display = 'none';
+  document.getElementById('perguntas-wrap').style.display = 'block';
+  document.getElementById('nav-btns').style.display = 'flex';
+
+
+  mostrarPergunta(1);
+  atualizarProgresso();
+}
+
+
+// ===================== PERGUNTAS =====================
+function mostrarPergunta(num) {
+  document.querySelectorAll('.pergunta-bloco').forEach(b => b.classList.remove('ativa'));
+  const bloco = document.getElementById('p' + num);
+  if (bloco) bloco.classList.add('ativa');
+
+
+  // Injeta nome da lead em destaque antes da pergunta
+  const primeiroNome = estado.nome.split(' ')[0];
+  bloco.querySelectorAll('.lead-nome').forEach(el => {
+    el.innerHTML = `<span class="pergunta-nome">${primeiroNome},</span> `;
+  });
+
+
+  // Restaura seleção anterior se existir
+  if (estado.respostas[num]) {
+    const btns = bloco.querySelectorAll('.opcao-btn');
+    btns.forEach(btn => {
+      if (btn.dataset.valor === estado.respostas[num].valor) {
+        btn.classList.add('selecionada');
+      }
+    });
+    document.getElementById('btn-avancar').disabled = false;
+  } else {
+    document.getElementById('btn-avancar').disabled = true;
+  }
+
+
+  // Controle botão voltar
+  document.getElementById('btn-voltar').style.display = num <= 1 ? 'none' : 'block';
+
+
+  // Texto do botão avancar
+  const btnAv = document.getElementById('btn-avancar');
+  btnAv.textContent = num === estado.totalPerguntas ? 'Ver meu diagnóstico →' : 'Próxima →';
+}
+
+
+function selecionar(btn, numPergunta, valor, descricao) {
+  const bloco = document.getElementById('p' + numPergunta);
+  bloco.querySelectorAll('.opcao-btn').forEach(b => b.classList.remove('selecionada'));
+  btn.classList.add('selecionada');
+  btn.dataset.valor = valor;
+  estado.respostas[numPergunta] = { valor, descricao, texto: btn.textContent.trim() };
+  document.getElementById('btn-avancar').disabled = false;
+}
+
+
+function avancarPergunta() {
+  if (estado.etapa < estado.totalPerguntas) {
+    estado.etapa++;
+    mostrarPergunta(estado.etapa);
+    atualizarProgresso();
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  } else {
+    gerarDiagnostico();
+  }
+}
+
+
+function voltarPergunta() {
+  if (estado.etapa > 1) {
+    estado.etapa--;
+    mostrarPergunta(estado.etapa);
+    atualizarProgresso();
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  }
+}
+
+
+function atualizarProgresso() {
+  const etapa = estado.etapa;
+  const total = estado.totalPerguntas;
+  const pct = etapa === 0 ? 0 : Math.round((etapa / total) * 100);
+  document.getElementById('progress-bar').style.width = pct + '%';
+  document.getElementById('progress-num').textContent = etapa === 0 ? '0 de ' + total : etapa + ' de ' + total;
+}
+
+
+// ===================== PERFIS =====================
+const perfis = {
+  emocional: {
+    icone: '🌸',
+    nome: 'A Comedora Emocional',
+    desc: <strong>Você não come por fome.</strong> Você come para sentir algo ou para parar de sentir algo. É ansiedade que vira vontade de doce. É estresse que viram petiscos à meia-noite. É tédio que vira belisco sem parar.<br><br>Seu maior desafio não está no prato. Está no que acontece antes de você chegar na cozinha. E enquanto você só tentar controlar a comida sem cuidar do que gera esse comportamento, o ciclo vai se repetir.,
+    sinais: [
+      'Come quando está ansiosa, entediada ou sob pressão emocional',
+      'Sente alívio momentâneo na comida, mas culpa logo em seguida',
+      'Dificuldade real de distinguir fome física de fome emocional',
+      'O efeito sanfona acontece junto com fases de estresse'
+    ],
+    mensagem: "Você não precisa de mais força de vontade. Você precisa de ferramentas para entender o que está por trás da compulsão. E isso é algo que se aprende."
+  },
+  perfeccionista: {
+    icone: '🎯',
+    nome: 'A Perfeccionista Que Se Sabota',
+    desc: <strong>Você começa com tudo</strong> — cardápio certinho, marmita preparada, determinação total. Mas qualquer deslize vira um gatilho de desistência. Uma fatia de bolo no domingo e o pensamento é "já que estraguei, deixa pra segunda". Esse padrão tudo ou nada está te custando caro.<br><br>O problema não é falta de disciplina. É que você estabeleceu regras tão rígidas que o menor erro parece fracasso total. E nenhuma transformação real sobrevive a esse nível de pressão.,
+    sinais: [
+      'Começa dietas com metas extremas e abandona no primeiro erro',
+      'A segunda-feira é sempre o dia de recomeçar',
+      'Qualquer desvio vira justificativa para desistir completamente',
+      'Se cobra muito mais do que se cuida'
+    ],
+    mensagem: "A constância vale mais do que a perfeição. Um passo imperfeito todos os dias chega muito mais longe do que uma corrida que para sempre na primeira pedra."
+  },
+  sanfona: {
+    icone: '🔄',
+    nome: 'A Prisioneira do Efeito Sanfona',
+    desc: <strong>Você já sabe emagrecer.</strong> Já fez isso várias vezes. O problema é que o peso volta sempre, e com ele a frustração de sentir que o esforço foi em vão. Isso não é falta de força de vontade. É que as dietas que você fez trabalharam contra o seu corpo, não com ele.<br><br>Restrição severa desregula hormônios, piora a relação com a comida e prepara o terreno para o reganho. Sair desse ciclo exige uma abordagem completamente diferente das que você já tentou.,
+    sinais: [
+      'Histórico de perda e recuperação de peso repetida',
+      'Toda dieta começa bem mas termina no mesmo lugar',
+      'Sente que o metabolismo "parou de responder"',
+      'Relação desgastada com a alimentação por tantas tentativas'
+    ],
+    mensagem: "Você não falhou na dieta. A dieta falhou em você. Existe uma maneira de emagrecer que o seu corpo não recupera depois, mas ela é diferente de tudo que você já tentou."
+  },
+  inflamada: {
+    icone: '🌿',
+    nome: 'O Corpo Que Pede Socorro',
+    desc: <strong>Seu corpo está inflamado</strong>, e isso está sabotando o seu emagrecimento de dentro para fora. Inchaço frequente, digestão lenta, cansaço que não passa e aquela dificuldade em perder peso mesmo quando você se esforça são sinais claros de que o intestino e o metabolismo precisam de atenção antes de qualquer dieta.<br><br>Quando o intestino está desequilibrado, hormônios como cortisol e insulina ficam desregulados. E sem esse equilíbrio, a balança não se move como deveria, não importa o quanto você tente.,
+    sinais: [
+      'Inchaço e desconforto abdominal frequentes',
+      'Dificuldade em perder peso mesmo com alimentação controlada',
+      'Intestino que reage mal ao estresse emocional',
+      'Ansiedade alimentar que pode ter origem hormonal e intestinal'
+    ],
+    mensagem: "Antes de controlar o que você come, é preciso cuidar de como o seu corpo processa o que você come. A modulação intestinal pode ser o primeiro passo que mudará tudo."
+  }
+};
+
+
+// ===================== LÓGICA DO DIAGNÓSTICO =====================
+function gerarDiagnostico() {
+  const r = estado.respostas;
+  const pontos = { emocional: 0, perfeccionista: 0, sanfona: 0, inflamada: 0 };
+
+
+  // Análise por pergunta
+  const mapa = {
+    // P1 — sentimento após comer além
+    culpa: 'emocional',
+    negacao: 'sanfona',
+    ansiedade: 'emocional',
+    resignacao: 'sanfona',
+
+
+    // P2 — gatilho para comer além
+    tedio: 'emocional',
+    recompensa: 'emocional',
+    social: 'emocional',
+    // ansiedade já mapeado acima → emocional ✓
+
+
+    // P3 — relação com dietas
+    perfeccionismo: 'perfeccionista',
+    sanfona: 'sanfona',
+    restricao: 'perfeccionista',
+    bloqueio: 'perfeccionista',
+
+
+    // P4 — maior obstáculo
+    rotina: 'perfeccionista',
+    motivacao: 'sanfona',
+    // ansiedade → emocional ✓
+    // perfeccionismo → perfeccionista ✓
+
+
+    // P5 — consciência fome real x emocional
+    nao: 'emocional',
+    'as-vezes': 'emocional',
+    confuso: 'inflamada',
+    sim: 'perfeccionista',
+
+
+    // P6 — como se sente com o corpo
+    vergonha: 'emocional',
+    frustracao: 'sanfona',
+    desconexao: 'inflamada',
+    cansaco: 'perfeccionista',
+
+
+    // P7 — saúde intestinal
+    sempre: 'inflamada',
+    'apos-excessos': 'inflamada',
+    estresse: 'inflamada',
+    raramente: 'perfeccionista',
+
+
+    // P8 — pensamento ao pensar em emagrecer
+    'restricao-mental': 'perfeccionista',
+    duvida: 'sanfona',
+    urgencia: 'sanfona',
+    'cansaco-mental': 'sanfona',
+
+
+    // P9 — o que quer sentir em 3 meses
+    leveza: 'emocional',
+    controle: 'perfeccionista',
+    confianca: 'sanfona',
+    saude: 'inflamada'
+  };
+
+
+  Object.values(r).forEach(resp => {
+    const cat = mapa[resp.valor];
+    if (cat) pontos[cat]++;
+  });
+
+
+  // Em caso de empate, escolhe o perfil com mais respostas diretas de intestino
+  let maxPontos = 0;
+  let perfilKey = 'emocional';
+  const ordem = ['inflamada', 'emocional', 'perfeccionista', 'sanfona']; // prioridade em empate
+  ordem.forEach(key => {
+    if (pontos[key] > maxPontos) {
+      maxPontos = pontos[key];
+      perfilKey = key;
+    }
+  });
+  estado.perfil = perfilKey;
+
+
+  mostrarDiagnostico(perfilKey);
+}
+
+
+function mostrarDiagnostico(perfilKey) {
+  const p = perfis[perfilKey];
+  const primeiroNome = estado.nome.split(' ')[0];
+
+
+  document.getElementById('tela-analise').style.display = 'none';
+  document.getElementById('tela-diagnostico').style.display = 'block';
+  window.scrollTo({ top: 0, behavior: 'smooth' });
+
+
+  document.getElementById('diag-saudacao').textContent = primeiroNome + ', veja o que descobrimos sobre você.';
+  document.querySelector('.diag-icone').textContent = p.icone;
+  document.getElementById('perfil-nome').textContent = p.nome;
+
+
+  // Insere nome no início da descrição do perfil
+  const descComNome = p.desc.replace('<strong>', `<strong>${primeiroNome}, `);
+  document.getElementById('perfil-desc').innerHTML = descComNome;
+
+
+  // Insere nome na mensagem final do perfil
+  document.getElementById('perfil-mensagem').textContent = p.mensagem;
+
+
+  // Insere nome na chamada do WhatsApp
+  document.querySelector('.diag-whatsapp h3').textContent = primeiroNome + ', receba sua orientação personalizada';
+  document.querySelector('.diag-whatsapp p').textContent = 'Seu diagnóstico foi gerado. Agora envie para a Eliene e receba um direcionamento exclusivo para destravar o seu emagrecimento, ' + primeiroNome + '.';
+
+
+  const lista = document.getElementById('perfil-sinais-lista');
+  lista.innerHTML = '';
+  p.sinais.forEach(s => {
+    const li = document.createElement('li');
+    li.textContent = s;
+    lista.appendChild(li);
+  });
+
+
+  // Monta mensagem WhatsApp
+  const respostasTexto = Object.entries(estado.respostas)
+    .map(([n, r]) => ${n}. ${r.texto})
+    .join('\n');
+
+
+  const mensagem = encodeURIComponent(
+    Olá, Eliene! 😊 Fiz a análise comportamental "Destrave seu Emagrecimento" e quero receber meu diagnóstico completo.\n\n +
+    *Nome:* ${estado.nome}\n +
+    *Idade:* ${estado.whats} anos\n +
+    *Meu perfil:* ${p.nome}\n\n +
+    *Minhas respostas:*\n${respostasTexto}\n\n +
+    Aguardo seu retorno! 💚
+  );
+
+
+  const numero = '5548991178020';
+  document.getElementById('btn-whatsapp').href = https://wa.me/${numero}?text=${mensagem};
+}
+</script>
+</body>
+</html>
